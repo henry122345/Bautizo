@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitación de Bautizo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#001f54,#b30000);
+    overflow:hidden;
+}
+
+body::before{
+    content:"";
+    position:absolute;
+    width:200%;
+    height:200%;
+    background-image:
+    repeating-linear-gradient(0deg,transparent 0 48px,rgba(255,255,255,.15) 49px 50px),
+    repeating-linear-gradient(90deg,transparent 0 48px,rgba(255,255,255,.15) 49px 50px);
+    animation:girar 20s linear infinite;
+}
+
+@keyframes girar{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+.card{
+    position:relative;
+    z-index:1;
+    width:90%;
+    max-width:360px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 25px rgba(0,0,0,.4);
+}
+
+.spider{
+    font-size:70px;
+    animation:subir 2s ease-in-out infinite;
+}
+
+@keyframes subir{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+h1{
+    margin:15px 0;
+    color:#ffeb3b;
+}
+
+p{
+    margin:20px 0;
+    line-height:1.6;
+}
+
+button{
+    padding:14px 28px;
+    border:none;
+    border-radius:30px;
+    background:#e60023;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="spider">🕷️</div>
+
+<h1>¡Bienvenidos a mi Bautizo!</h1>
+
+<p>
+Con mucha alegría quiero invitarte a compartir este día tan especial para mí y mi familia.
+<br><br>
+¡Tu presencia hará este momento aún más inolvidable!
+</p>
+
+<button onclick="alert('¡Gracias por acompañarme en este día tan especial! 🕷️❤️')">
+Entrar
+</button>
+
+</div>
+
+</body>
+</html>
